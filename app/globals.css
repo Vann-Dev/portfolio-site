@@ -2,7 +2,17 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #000000;
+
+  /* Neobrutalism colors - bright and saturated */
+  --neo-yellow: #FFEB3B;
+  --neo-pink: #FF4081;
+  --neo-blue: #2196F3;
+  --neo-green: #4CAF50;
+  --neo-orange: #FF9800;
+  --neo-purple: #9C27B0;
+  --neo-red: #F44336;
+  --neo-cyan: #00BCD4;
 }
 
 @theme inline {
@@ -10,17 +20,29 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Neobrutalism theme colors */
+  --color-neo-yellow: var(--neo-yellow);
+  --color-neo-pink: var(--neo-pink);
+  --color-neo-blue: var(--neo-blue);
+  --color-neo-green: var(--neo-green);
+  --color-neo-orange: var(--neo-orange);
+  --color-neo-purple: var(--neo-purple);
+  --color-neo-red: var(--neo-red);
+  --color-neo-cyan: var(--neo-cyan);
+
+  /* Neobrutalism shadows - offset, not blurred */
+  --shadow-neo: 4px 4px 0px #000000;
+  --shadow-neo-lg: 8px 8px 0px #000000;
+  --shadow-neo-sm: 2px 2px 0px #000000;
+
+  /* Border widths */
+  --border-neo: 3px;
+  --border-neo-thick: 5px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
